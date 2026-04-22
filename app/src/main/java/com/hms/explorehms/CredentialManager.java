@@ -19,6 +19,7 @@ import android.net.Uri;
 
 import com.huawei.hms.support.account.service.AccountAuthService;
 import com.huawei.hms.support.hwid.result.AuthHuaweiId;
+import com.huawei.hms.support.account.result.AuthAccount;
 import com.huawei.hms.support.hwid.service.HuaweiIdAuthService;
 
 public class CredentialManager {
@@ -66,6 +67,12 @@ public class CredentialManager {
 
     public static Uri getProfilePic() {
         return huaweiId.getAvatarUri();
+    }
+
+    public static void setCredentials(AuthAccount authAccount){
+        // compatibility stub for Account Kit updates
+        huaweiId = null; // We might need to store AuthAccount if used widely
+        isSignedOut = false;
     }
 
     public static void setCredentials(AuthHuaweiId authHuaweiId){
