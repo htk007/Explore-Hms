@@ -186,14 +186,14 @@ public class LoginActivity extends AppCompatActivity {
 
         final Activity activity = this;
 
-        task.addOnSuccessListener(authHuaweiId -> {
-            //CredentialManager.setCredentials(authHuaweiId);
+        task.addOnSuccessListener(authAccount -> {
+            //CredentialManager.setCredentials(authAccount);
             Toast.makeText(activity, "Silent SignIn Successfull", Toast.LENGTH_SHORT).show();
             //activity.finish();
             //Util.startActivity(activity, UserDetailActivity.class);
             // Obtain HUAWEI ID information.
-            Log.i("DEBUG", "displayName:" + authHuaweiId.getDisplayName());
-            Log.i("CARRIER ID: ", String.valueOf(authHuaweiId.getCarrierId()));
+            Log.i("DEBUG", "displayName:" + authAccount.getDisplayName());
+            Log.i("CARRIER ID: ", String.valueOf(authAccount.getCarrierId()));
         });
 
         task.addOnFailureListener(e -> {
@@ -219,7 +219,7 @@ public class LoginActivity extends AppCompatActivity {
     protected void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
 
-        Task<AuthHuaweiId> authHuaweiIdTask = HuaweiIdAuthManager.parseAuthResultFromIntent(data);
+        Task<AuthAccount> authAccountTask = AccountAuthManager.parseAuthResultFromIntent(data);
 
         switch (requestCode) {
             case REQUEST_SIGN_IN_LOGIN:
@@ -228,8 +228,8 @@ public class LoginActivity extends AppCompatActivity {
 
             case REQUEST_SIGN_IN_AUTH_CODE:
 
-                if (authHuaweiIdTask.isSuccessful()) {
-                    AuthHuaweiId huaweiAccount = authHuaweiIdTask.getResult();
+                if (authAccountTask.isSuccessful()) {
+                    AuthAccount huaweiAccount = authAccountTask.getResult();
 
                     CredentialManager.setCredentials(huaweiAccount);
 
@@ -245,8 +245,8 @@ public class LoginActivity extends AppCompatActivity {
                     Log.i("DEBUG", "signIn success " + huaweiAccount.getCarrierId());
 
                 } else {
-                    Toast.makeText(this, "Error ->" + "signIn failed: " + ((ApiException) authHuaweiIdTask.getException()).getStatusCode(), Toast.LENGTH_SHORT).show();
-                    Log.i("ERROR ->", "signIn failed: " + ((ApiException) authHuaweiIdTask.getException()).getStatusCode());
+                    Toast.makeText(this, "Error ->" + "signIn failed: " + ((ApiException) authAccountTask.getException()).getStatusCode(), Toast.LENGTH_SHORT).show();
+                    Log.i("ERROR ->", "signIn failed: " + ((ApiException) authAccountTask.getException()).getStatusCode());
                 }
                 break;
             default: // default state
