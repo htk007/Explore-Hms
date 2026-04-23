@@ -61,7 +61,7 @@ dependencies {
 
     //Game Service
     implementation 'com.huawei.hms:game:6.1.0.301'
-    implementation 'com.huawei.hms:base:6.1.0.301'
+    implementation 'com.huawei.hms:base:6.13.0.303'
 
     implementation files('gameservices-1.0.0.300.jar')
 }
