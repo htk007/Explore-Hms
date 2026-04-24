@@ -54,7 +54,7 @@ dependencies {
     implementation project(":app")
 
     /*Add cronet related*/
-    implementation 'com.huawei.hms:hquic-provider:5.0.1.300'
+    implementation 'com.huawei.hms:hquic-provider:5.0.2.300'
 /*    implementation 'androidx.appcompat:appcompat:1.2.0'
     implementation 'androidx.constraintlayout:constraintlayout:2.0.4'*/
 

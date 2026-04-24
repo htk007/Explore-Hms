@@ -46,7 +46,7 @@ android {
 
 dependencies {
     implementation project(":app")
-    implementation 'com.huawei.hms:hms5gmodem-crowdtesting:6.0.0.303'
+    implementation 'com.huawei.hms:hms5gmodem-crowdtesting:6.3.0.001'
     implementation 'com.jakewharton:butterknife:10.2.0'
     annotationProcessor 'com.jakewharton:butterknife-compiler:10.2.0'
 }
