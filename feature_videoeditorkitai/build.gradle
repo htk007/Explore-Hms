@@ -73,7 +73,7 @@ dependencies {
 
     implementation 'com.huawei.android.hms:security-intent:1.1.5.306'
     implementation "com.huawei.android.hms:security-base:1.1.5.306"
-    implementation 'com.huawei.hms:network-grs:5.0.1.303'
+    implementation 'com.huawei.hms:network-grs:8.0.1.320'
 
     // TEMPLATE
     implementation 'com.google.android.exoplayer:exoplayer-core:2.12.2'
@@ -82,7 +82,7 @@ dependencies {
     implementation 'com.danikula:videocache:2.7.0'
 
     implementation 'com.huawei.hms:video-editor-sdk:1.9.0.301'
-    implementation 'com.huawei.hms:video-editor-ai:1.9.0.301'
+    implementation 'com.huawei.hms:video-editor-ai:1.9.0.302'
 
     implementation 'com.huawei.hms:video-editor-ai-beauty:1.8.0.300'
     implementation 'com.huawei.hms:video-editor-ai-beauty-model:1.8.0.300'

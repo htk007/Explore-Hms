@@ -256,22 +256,22 @@ dependencies {
     // end of 3rd party Libraries
 
     //agconnect version
-    api 'com.huawei.agconnect:agconnect-core:1.8.0.300'
+    api 'com.huawei.agconnect:agconnect-core:1.9.5.302'
 
     //Analytics Kit
-    api 'com.huawei.hms:hianalytics:6.12.0.300'
+    api 'com.huawei.hms:hianalytics:6.12.0.301'
 
     //cloud storage
-    api "com.huawei.agconnect:agconnect-storage:1.9.1.301"
+    api "com.huawei.agconnect:agconnect-storage:1.9.5.302"
 
     //DTM
-    api 'com.huawei.hms:dtm-api:6.6.0.305'
+    api 'com.huawei.hms:dtm-api:6.6.0.308'
 
     //hquic
-    implementation 'com.huawei.hms:hquic-provider:5.0.1.300'
+    implementation 'com.huawei.hms:hquic-provider:5.0.2.300'
 
     //Dynamic Ability
-    api 'com.huawei.hms:dynamicability:1.0.18.300'
+    api 'com.huawei.hms:dynamicability:1.0.19.301'
 
     //Location Kit
     implementation 'com.huawei.hms:location:6.11.0.301'
@@ -280,13 +280,13 @@ dependencies {
     implementation 'com.huawei.hms:site:6.5.1.300'
 
     //Account Kit
-    api 'com.huawei.hms:hwid:6.12.0.300'
+    api 'com.huawei.hms:hwid:6.14.0.300'
 
     // Scan Kit
-    implementation 'com.huawei.hms:scan:2.11.0.300'
+    implementation 'com.huawei.hms:scan:2.15.0.301'
 
     //Cloud functions sdk
-    api 'com.huawei.agconnect:agconnect-function:1.9.1.301'
+    api 'com.huawei.agconnect:agconnect-function:1.9.5.302'
 
     //audio kit
     api 'com.huawei.hms:audiokit-player:1.6.0.300'
@@ -298,126 +298,126 @@ dependencies {
      *   ML kit
      */
     //Text Recognition SDK
-    api 'com.huawei.hms:ml-computer-vision-ocr:3.8.0.303'
+    api 'com.huawei.hms:ml-computer-vision-ocr:3.18.1.302'
     // Import the Latin-based language model package.
-    api 'com.huawei.hms:ml-computer-vision-ocr-latin-model:3.8.0.303'
+    api 'com.huawei.hms:ml-computer-vision-ocr-latin-model:3.18.1.302'
     // Import the Japanese and Korean model package.
-    api 'com.huawei.hms:ml-computer-vision-ocr-jk-model:3.8.0.303'
+    api 'com.huawei.hms:ml-computer-vision-ocr-jk-model:3.18.1.302'
     // Import the Chinese and English model package.
-    api 'com.huawei.hms:ml-computer-vision-ocr-cn-model:3.8.0.303'
+    api 'com.huawei.hms:ml-computer-vision-ocr-cn-model:3.18.1.302'
     // Bank Card Recognition
-    api 'com.huawei.hms:ml-computer-card-bcr:3.7.0.302'
-    api 'com.huawei.hms:ml-computer-card-gcr-plugin:2.0.1.300'
+    api 'com.huawei.hms:ml-computer-card-bcr:3.18.1.300'
+    api 'com.huawei.hms:ml-computer-card-gcr-plugin:3.17.11.301'
 
     //Text Embedding
-    api 'com.huawei.hms:ml-nlp-textembedding:3.9.0.300'
+    api 'com.huawei.hms:ml-nlp-textembedding:3.11.0.302'
 
     //ID card
     api 'com.huawei.hms:ml-computer-card-icr-cn:3.7.0.303'
     api 'com.huawei.hms:ml-computer-card-icr-vn:3.7.0.303'
 
     // object detection
-    api 'com.huawei.hms:ml-computer-vision-livenessdetection:3.7.0.302'
+    api 'com.huawei.hms:ml-computer-vision-livenessdetection:3.16.8.300'
 
-    api 'com.huawei.hms:ml-computer-voice-asr-plugin:3.5.0.301'
+    api 'com.huawei.hms:ml-computer-voice-asr-plugin:3.16.7.302'
 
     // Face Shape
-    api 'com.huawei.hms:ml-computer-vision-face:3.7.0.301'
-    api 'com.huawei.hms:ml-computer-vision-face-shape-point-model:3.7.0.301'
-    api 'com.huawei.hms:ml-computer-vision-face-emotion-model:3.7.0.301'
-    api 'com.huawei.hms:ml-computer-vision-face-feature-model:3.7.0.301'
-    api 'com.huawei.hms:ml-computer-vision-face-3d-model:3.7.0.301'
+    api 'com.huawei.hms:ml-computer-vision-face:3.18.1.300'
+    api 'com.huawei.hms:ml-computer-vision-face-shape-point-model:3.18.1.300'
+    api 'com.huawei.hms:ml-computer-vision-face-emotion-model:3.18.1.300'
+    api 'com.huawei.hms:ml-computer-vision-face-feature-model:3.18.1.300'
+    api 'com.huawei.hms:ml-computer-vision-face-3d-model:3.18.1.300'
 
     // Face Verification
-    api 'com.huawei.hms:ml-computer-vision-faceverify:3.6.0.304'
-    api 'com.huawei.hms:ml-computer-vision-faceverify-model:3.6.0.304'
+    api 'com.huawei.hms:ml-computer-vision-faceverify:3.11.0.302'
+    api 'com.huawei.hms:ml-computer-vision-faceverify-model:3.11.0.302'
 
     // Image Segmentation
-    api 'com.huawei.hms:ml-computer-vision-segmentation:3.7.0.302'
-    api 'com.huawei.hms:ml-computer-vision-image-segmentation-multiclass-model:3.7.0.302'
-    api 'com.huawei.hms:ml-computer-vision-image-segmentation-body-model:3.7.0.302'
+    api 'com.huawei.hms:ml-computer-vision-segmentation:3.17.11.301'
+    api 'com.huawei.hms:ml-computer-vision-image-segmentation-multiclass-model:3.17.11.301'
+    api 'com.huawei.hms:ml-computer-vision-image-segmentation-body-model:3.17.11.301'
 
     /**
     * Don't change this dependencies for successfully release
     **/
 
     // Product Visual Search -------------------------------------------------------------------- //
-    api 'com.huawei.hms:ml-product-visual-search-plugin:3.7.0.302'
+    api 'com.huawei.hms:ml-product-visual-search-plugin:3.11.0.301'
 
     // Image Super Resolution ------------------------------------------------------------------- //
-    api 'com.huawei.hms:ml-computer-vision-imagesuperresolution:3.7.0.302'
-    api 'com.huawei.hms:ml-computer-vision-imagesuperresolution-model:3.5.0.301'
+    api 'com.huawei.hms:ml-computer-vision-imagesuperresolution:3.11.0.301'
+    api 'com.huawei.hms:ml-computer-vision-imagesuperresolution-model:3.11.0.301'
 
     // Document Skew Correction ----------------------------------------------------------------- //
-    api 'com.huawei.hms:ml-computer-vision-documentskew:3.7.0.301'
+    api 'com.huawei.hms:ml-computer-vision-documentskew:3.11.0.301'
     api 'com.huawei.hms:ml-computer-vision-documentskew-model:3.7.0.301'
 
     // Text Image Super-Resolution -------------------------------------------------------------- //
-    api 'com.huawei.hms:ml-computer-vision-textimagesuperresolution:3.7.0.301'
-    api 'com.huawei.hms:ml-computer-vision-textimagesuperresolution-model:3.7.0.301'
+    api 'com.huawei.hms:ml-computer-vision-textimagesuperresolution:3.11.0.303'
+    api 'com.huawei.hms:ml-computer-vision-textimagesuperresolution-model:3.11.0.303'
 
     // Scene Detection -------------------------------------------------------------------------- //
-    api 'com.huawei.hms:ml-computer-vision-scenedetection:3.7.0.303'
+    api 'com.huawei.hms:ml-computer-vision-scenedetection:3.11.0.302'
 
-    api 'com.huawei.hms:ml-computer-vision-image-classification-model:3.5.0.302'
+    api 'com.huawei.hms:ml-computer-vision-image-classification-model:3.7.0.301'
     api 'com.huawei.hms:ml-computer-vision-object-detection-model:3.7.0.301'
-    api 'com.huawei.hms:ml-computer-vision-cloud:3.9.0.300'
+    api 'com.huawei.hms:ml-computer-vision-cloud:3.16.7.300'
     api 'com.huawei.hms:ml-computer-vision-formrecognition-model:3.7.0.301'
-    api 'com.huawei.hms:ml-computer-vision-handkeypoint:3.7.0.301'
+    api 'com.huawei.hms:ml-computer-vision-handkeypoint:3.11.0.301'
     api 'com.huawei.hms:ml-computer-vision-handkeypoint-model:3.7.0.301'
-    api 'com.huawei.hms:ml-computer-vision-gesture-model:3.5.0.301'
+    api 'com.huawei.hms:ml-computer-vision-gesture-model:3.7.0.301'
 
     // Skeleton detection
-    api 'com.huawei.hms:ml-computer-vision-skeleton:3.7.0.301'
-    api 'com.huawei.hms:ml-computer-vision-skeleton-model:3.7.0.301'
-    api 'com.huawei.hms:ml-computer-vision-skeleton-model:3.7.0.301'
+    api 'com.huawei.hms:ml-computer-vision-skeleton:3.11.0.301'
+    api 'com.huawei.hms:ml-computer-vision-skeleton-model:3.11.0.301'
+    api 'com.huawei.hms:ml-computer-vision-skeleton-model:3.11.0.301'
 
     // hand detection
-    api 'com.huawei.hms:ml-computer-vision-yoga-model:2.0.4.300'
+    api 'com.huawei.hms:ml-computer-vision-yoga-model:3.11.0.301'
 
     // Language detection
     //implementation 'com.huawei.hms:ml-computer-language-detection:2.2.0.300'
     // Import the base SDK.
-    api 'com.huawei.hms:ml-computer-language-detection:3.9.0.300'
+    api 'com.huawei.hms:ml-computer-language-detection:3.11.0.302'
     // Import the language detection algorithm package.
-    api 'com.huawei.hms:ml-computer-language-detection-model:3.6.0.312'
+    api 'com.huawei.hms:ml-computer-language-detection-model:3.11.0.302'
 
     // translate
-    api 'com.huawei.hms:ml-computer-translate:3.9.0.300'
+    api 'com.huawei.hms:ml-computer-translate:3.11.0.302'
     // Import the translation algorithm package.
-    api 'com.huawei.hms:ml-computer-translate-model:3.7.0.301'
+    api 'com.huawei.hms:ml-computer-translate-model:3.11.0.302'
 
     // Real time transcription
-    api 'com.huawei.hms:ml-computer-voice-realtimetranscription:3.9.0.300'
+    api 'com.huawei.hms:ml-computer-voice-realtimetranscription:3.16.7.302'
 
     // Voice
-    api 'com.huawei.hms:ml-computer-voice-aft:3.9.0.300'
+    api 'com.huawei.hms:ml-computer-voice-aft:3.11.0.301'
     //implementation 'com.huawei.hms:ml-computer-voice-tts:2.2.0.300'
     // Import the base SDK.
-    api 'com.huawei.hms:ml-computer-voice-tts:3.9.0.301'
+    api 'com.huawei.hms:ml-computer-voice-tts:3.17.2.300'
     // Import the bee voice package.
     api 'com.huawei.hms:ml-computer-voice-tts-model-bee:3.6.0.300'
     // Import the eagle voice package.
     api 'com.huawei.hms:ml-computer-voice-tts-model-eagle:3.6.0.300'
 
     //ASR
-    api 'com.huawei.hms:ml-computer-voice-asr:3.9.0.300'
+    api 'com.huawei.hms:ml-computer-voice-asr:3.16.7.302'
 
     //Sound detection
-    api 'com.huawei.hms:ml-speech-semantics-sounddect-sdk:3.5.0.302'
-    api 'com.huawei.hms:ml-speech-semantics-sounddect-model:3.5.0.302'
+    api 'com.huawei.hms:ml-speech-semantics-sounddect-sdk:3.11.0.303'
+    api 'com.huawei.hms:ml-speech-semantics-sounddect-model:3.11.0.303'
 
     // ML KIT END
 
     //nearby
-    api 'com.huawei.hms:nearby:6.12.1.300'
+    api 'com.huawei.hms:nearby:6.15.0.320'
 
     //Video Kit
    // api "com.huawei.hms:videokit-player:1.0.10.302"
-    api 'com.huawei.hms:videokit-player:1.0.14.301'
-    api 'com.huawei.hms:videokit-player-fallback:1.0.14.301'
-    api 'com.huawei.hms:videokit-hdrvivid:1.0.14.301'
-    api 'com.huawei.hms:videokit-hdrability:1.0.14.301'
+    api 'com.huawei.hms:videokit-player:1.0.16.302'
+    api 'com.huawei.hms:videokit-player-fallback:1.0.16.302'
+    api 'com.huawei.hms:videokit-hdrvivid:1.0.16.302'
+    api 'com.huawei.hms:videokit-hdrability:1.0.16.302'
 
 
     //Scene kit
@@ -430,51 +430,51 @@ dependencies {
     api 'com.huawei.scenekit:scenekit-iphysics-utils:6.0.0.301'*/
 
     //App linking
-    api 'com.huawei.agconnect:agconnect-applinking:1.9.1.301'
+    api 'com.huawei.agconnect:agconnect-applinking:1.9.5.302'
 
     //FIDO
-    api 'com.huawei.hms:fido-fido2:6.7.0.301'
-    api 'com.huawei.hms:fido-bioauthn-androidx:6.7.0.301'
+    api 'com.huawei.hms:fido-fido2:6.7.0.303'
+    api 'com.huawei.hms:fido-bioauthn-androidx:6.7.0.303'
 
     //Awareness Kit
     api 'com.huawei.hms:awareness:3.4.0.302'
 
     //Push Kit
-    api 'com.huawei.hms:push:6.11.0.300'
+    api 'com.huawei.hms:push:6.13.0.301'
 
     //MAP kit
-    api "com.huawei.hms:maps:6.11.2.301"
-    //api 'com.huawei.hms:maps-advance:6.4.1.300'
+    api "com.huawei.hms:maps:6.15.1.320"
+    //api 'com.huawei.hms:maps-advance:6.15.1.320'
 
     //Ads Kit
     //api 'com.huawei.hms:ads-lite:13.4.54.300'
-    //api 'com.huawei.hms:ads-consent:3.4.54.300'
+    //api 'com.huawei.hms:ads-consent:3.4.85.300'
     //api 'com.huawei.hms:ads-omsdk:1.3.35'
 
     // Image Kit
     api 'com.huawei.hms:image-vision:1.0.3.306'
 
     //Game Kit
-    api "com.huawei.hms:game:6.10.0.300"
+    api "com.huawei.hms:game:6.14.0.301"
 
     //Drive Kit
-    api 'com.huawei.hms:drive:5.2.0.300'
+    api 'com.huawei.hms:drive:5.2.0.304'
 
     //Crash Service
-    api 'com.huawei.agconnect:agconnect-crash:1.9.1.301'
+    api 'com.huawei.agconnect:agconnect-crash:1.9.5.302'
 
     //Remote Configuration
-    api 'com.huawei.agconnect:agconnect-remoteconfig:1.9.1.300'
+    api 'com.huawei.agconnect:agconnect-remoteconfig:1.9.5.302'
 
     //App Messaging
-    api 'com.huawei.agconnect:agconnect-appmessaging:1.9.1.301'
+    api 'com.huawei.agconnect:agconnect-appmessaging:1.9.5.302'
 
     //AR Engine
     api 'com.huawei.hms:arenginesdk:4.0.0.5'
 
     //Audio Editor Kit
-    api 'com.huawei.hms:audio-editor-ui:1.8.0.301'
-    api 'com.huawei.hms:audio-editor-sdk:1.8.0.301'
+    api 'com.huawei.hms:audio-editor-ui:1.11.0.302'
+    api 'com.huawei.hms:audio-editor-sdk:1.11.0.302'
 
     // AV Pipeline Kit
     api 'com.huawei.hms:avpipelinesdk:6.0.0.302'
@@ -484,9 +484,9 @@ dependencies {
     api 'com.huawei.hms:avpipeline-fallback-sounddetect:6.0.0.302'
 
     //3D modelling kit
-    implementation 'com.huawei.hms:modeling3d-object-reconstruct:1.9.0.300'
-    implementation 'com.huawei.hms:modeling3d-material-generate:1.9.0.300'
-    implementation 'com.huawei.hms:modeling3d-objectreconstruct-slam:1.9.0.300'
+    implementation 'com.huawei.hms:modeling3d-object-reconstruct:1.9.0.301'
+    implementation 'com.huawei.hms:modeling3d-material-generate:1.9.0.301'
+    implementation 'com.huawei.hms:modeling3d-objectreconstruct-slam:1.9.0.301'
     implementation 'com.huawei.hms:modeling3d-motion-capture:1.7.0.302'
     implementation 'com.huawei.hms:modeling3d-motion-capture-model:1.7.0.302'
     implementation 'pub.devrel:easypermissions:3.0.0'
@@ -497,7 +497,7 @@ dependencies {
     //api 'com.huawei.hms:video-editor-sdk:1.7.0.300'
 
     //Keyring Service
-    implementation "com.huawei.hms:keyring-credential:6.9.0.301"
+    implementation "com.huawei.hms:keyring-credential:6.9.0.303"
     //App Update (Third Party)
     implementation fileTree(include: ['*.jar'], dir: 'libs')
     implementation project(':app_update')
